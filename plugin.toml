@@ -1,0 +1,53 @@
+id = "suhaoran.mybatis-log"
+name = "MyBatis Log"
+version = "0.1.0"
+description = "参照 MyBatis Log Free：把 MyBatis 控制台日志里的 Preparing / Parameters 一键还原成可执行的 SQL。"
+authors = ["suhaoran"]
+license = "MIT"
+categories = ["tools", "frameworks"]
+icon = "icons/mybatis.svg"
+engines.openidea = "^1.21"
+wasm = "dist/plugin.wasm"
+activation = ["on-command:*", "on-event:run-output"]
+
+[capabilities]
+required = ["storage"]
+optional = ["run.output", "clipboard", "clipboard.read", "events"]
+
+[[contributes.commands]]
+id = "open"
+title = "MyBatis Log: 打开日志还原"
+category = "MyBatis Log"
+
+[[contributes.commands]]
+id = "paste"
+title = "MyBatis Log: 从剪贴板解析日志"
+category = "MyBatis Log"
+
+[[contributes.commands]]
+id = "clear"
+title = "MyBatis Log: 清空"
+category = "MyBatis Log"
+
+[[contributes.keymaps]]
+command = "paste"
+key = "Ctrl+Alt+L"
+mac = "Meta+Alt+L"
+
+[[contributes.views]]
+id = "panel"
+title = "MyBatis Log"
+icon = "icons/mybatis.svg"
+location = "bottom"
+web = "web/index.html"
+
+[[contributes.menus]]
+menu = "tools"
+command = "open"
+
+[[contributes.menus]]
+menu = "tools"
+command = "paste"
+
+[contributes.settings]
+schema = "settings.schema.json"

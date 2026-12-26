@@ -1,0 +1,58 @@
+{
+  "properties": {
+    "formatSql": {
+      "type": "boolean",
+      "title": "美化还原后的 SQL",
+      "description": "对还原出的 SQL 按关键字换行、缩进（仅影响展示；工具窗里可随时切换）",
+      "default": true
+    },
+    "ignoreKeywords": {
+      "type": "string",
+      "multiline": true,
+      "title": "忽略关键字",
+      "description": "每行一个关键字；控制台行里出现任一关键字时跳过该行并丢弃尚未还原的 Preparing",
+      "default": ""
+    },
+    "maxEntries": {
+      "type": "integer",
+      "title": "最多保留条数",
+      "description": "工具窗里保留的已还原 SQL 条数上限",
+      "default": 300
+    },
+    "selectColor": {
+      "type": "string",
+      "title": "SELECT 语句字体颜色",
+      "presentation": "color",
+      "description": "SELECT 语句的字体颜色（SQL 正文，徽章同色）。点色块用取色器选，或直接填十六进制 #RRGGBB",
+      "default": "#7ee787"
+    },
+    "insertColor": {
+      "type": "string",
+      "title": "INSERT 语句字体颜色",
+      "presentation": "color",
+      "description": "INSERT 语句的字体颜色（SQL 正文，徽章同色）。点色块用取色器选，或直接填十六进制 #RRGGBB",
+      "default": "#79c0ff"
+    },
+    "updateColor": {
+      "type": "string",
+      "title": "UPDATE 语句字体颜色",
+      "presentation": "color",
+      "description": "UPDATE 语句的字体颜色（SQL 正文，徽章同色）。点色块用取色器选，或直接填十六进制 #RRGGBB",
+      "default": "#e3b341"
+    },
+    "deleteColor": {
+      "type": "string",
+      "title": "DELETE 语句字体颜色",
+      "presentation": "color",
+      "description": "DELETE 语句的字体颜色（SQL 正文，徽章同色）。点色块用取色器选，或直接填十六进制 #RRGGBB",
+      "default": "#f85149"
+    },
+    "otherColor": {
+      "type": "string",
+      "title": "其它语句字体颜色",
+      "presentation": "color",
+      "description": "REPLACE / MERGE 等其它语句的字体颜色（SQL 正文，徽章同色）。点色块用取色器选，或直接填十六进制 #RRGGBB",
+      "default": "#a371f7"
+    }
+  }
+}
