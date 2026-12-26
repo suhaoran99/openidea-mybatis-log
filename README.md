@@ -23,7 +23,7 @@ export CARGO_HOME=/Users/suhaoran/projects/.cargo-home PATH=~/.cargo/bin:$PATH
 cargo test                      # 26 个单元测试
 openidea-plugin build           # 编译 wasm 并校验清单 → dist/plugin.wasm
 openidea-plugin link .          # 链接进 IDE：Settings › Plugins 打开即加载
-openidea-plugin pack            # 打包 → suhaoran.mybatis-log-0.1.0.oiplugin
+openidea-plugin pack            # 打包 → suhaoran.mybatis-log-0.1.1.oiplugin
 ```
 
 `link` 之后在 OpenIDEA 的 **Settings › Plugins** 打开一次即可加载；改动代码后重新

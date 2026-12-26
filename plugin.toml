@@ -1,7 +1,8 @@
 id = "suhaoran.mybatis-log"
 name = "MyBatis Log"
-version = "0.1.0"
+version = "0.1.1"
 description = "参照 MyBatis Log Free：把 MyBatis 控制台日志里的 Preparing / Parameters 一键还原成可执行的 SQL。"
+description-file = "docs/overview.md"
 authors = ["suhaoran"]
 license = "MIT"
 categories = ["tools", "frameworks"]
